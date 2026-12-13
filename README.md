@@ -18,6 +18,12 @@ checkout run on a self-hosted Ubuntu server (Nginx + PHP-FPM + MySQL). No real p
 
 ![Product detail with minimum order, stock and request-quantity button](assets/product.png)
 
+## My contribution
+
+- **System design.** Designed the data model and workflows for the storefront, checkout, and order management.
+- **Development.** Implemented Laravel features for the catalog and checkout, including cart validation, promo codes, and simulated QRIS and virtual account payments.
+- **Testing.** Tested purchase and order flows manually and added automated regression coverage for checkout, payment deadlines, and stock release after cancellation or expiration.
+
 ## Highlights
 
 - **Full order flow.** Catalog → product variants → cart → shipping → promo → payment → order
@@ -171,4 +177,3 @@ Use `try_files $uri /index.php?$query_string;` without `$uri/`, or Nginx returns
 Semester 4 project (e-commerce platform), Information Systems Study Program, Universitas Multimedia
 Nusantara. Originally built with XAMPP and Visual Studio Code on Laravel 9, later hardened (8 bugs
 fixed with regression tests), upgraded to Laravel 13 and deployed on a self-hosted Ubuntu server.
-<!-- TODO: add "My contribution" section (system design, programming) -->
